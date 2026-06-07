@@ -1,0 +1,17 @@
+{
+  "Python Setup Boilerplate": {
+    "scope": "python",
+    "prefix": "setup",
+    "body": [
+      "import sys",
+      "",
+      "def main():",
+      "    temp = sys.stdin.read()",
+      "    $0",
+      "",
+      "if __name__ == '__main__':",
+      "    main()"
+    ],
+    "description": "Setup stdin, main initialization, and main declaration for CSES files"
+  }
+}
