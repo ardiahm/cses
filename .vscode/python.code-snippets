@@ -6,7 +6,7 @@
       "import sys",
       "",
       "def main():",
-      "    temp = sys.stdin.read()",
+      "    temp = sys.stdin.readline()",
       "    $0",
       "",
       "if __name__ == '__main__':",
